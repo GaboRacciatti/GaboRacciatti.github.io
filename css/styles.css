@@ -554,6 +554,10 @@ a {
     align-items: center;
 }
 
+.education-card + .education-card {
+    margin-top: 1rem;
+}
+
 .education-card span {
     color: var(--muted);
 }
